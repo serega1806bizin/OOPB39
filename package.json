@@ -1,0 +1,19 @@
+{
+  "name": "9",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "task1": "node task1/task1.js",
+    "task2": "node task2/task2.js",
+    "task3": "node task3/task3.js",
+    "task4": "node task4/task4.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.2"
+  }
+}
